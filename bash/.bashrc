@@ -7,6 +7,7 @@
 
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
+alias ll='ls -lah'
 # 自己定义的命令
 alias tback='sudo grub-mkconfig -o /boot/grub/grub.cfg'
 alias cdman='cd /usr/local/share/man/man1/'
