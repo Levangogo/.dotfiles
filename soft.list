@@ -1,0 +1,77 @@
+#---archlinux基础包---
+#安装系统时就需要安装的包
+linux-firmware      #linux固件
+linux               #内核软件包
+base                #定义archlinux安装的最小包集
+base-devel          #AUR包必须安装的前置
+btrfs-progs         #btrfs文件系统包
+archlinux-keyring   #GPG证书
+networkmanager      #网络管理
+vim                 #编辑器
+amd-ucode           #芯片微码
+grub                #启动引导器
+grub-btrfs          #自动生成grub启动项时，添加快照入口
+efibootmgr          #被grub将启动项写入nvram(磁盘?)
+os-prober           #引导win系统
+fastfetch           #信息打印工具
+
+#---桌面环境与常用应用---
+plasma-meta         #元软件包，包含会话管理器、合成器kwin、启动器krunner、桌面、面板、锁屏、系统托盘、全局快捷键、电源管理
+konsole             #终端模拟器
+dolphin             #文件管理器
+egl-wayland         #把画面送到内核
+yay                 #AUR软件管理包
+ntfs-3g             #识别硬盘
+sof-firmware        #声音固件
+alsa-firmware       #声音固件
+packagekit          #图形界面前台
+packagekit-qt6      #图形界面后台
+
+#---字体表情---
+adobe-source-han-serif-cn-fonts 
+wqy-zenhei          #和上面一样，开源中文字体，一般安上这个文泉驿就能解决wine中文方块问题
+noto-fonts          #谷歌开源字体
+noto-fonts-extra    #谷歌开源字体
+noto-fonts-emoji    #谷歌开源表情
+
+#---输入法---
+fcitx               #输入法框架本体
+fcitx-configtool    #输入法配置前端
+fcitx5-gtk          #前端模块
+fcitx5-qt           #同上
+fcitx5-chinese-addons#官方中文输入引擎
+fcitx5-material-color#输入法主题
+
+#---显卡驱动---
+nvidia
+lib32-nvidia-utils
+nvidia-settings
+
+#---通讯软件---
+linuxqq
+wechat-universal-bwrap
+
+#--shell---
+zsh
+zsh-completions
+
+#---代理软件---
+clash-verge-rev-bin
+daed
+
+#---常用软件---
+microsoft-edge-stable-bin   #浏览器
+nano                        #tui文本编辑器
+gedit                       #图形文本编辑器
+typora                      #markdown编辑器
+man-db                      #阅读man的组件
+man-pages                   #man手册本体
+man-pages-zh_cn             #中文化man手册
+openssh                     #ssh核心工具 ssh ssh-keygen sshd
+#ark 压缩软件
+#gwenview 图像处理器
+
+#---备份与迁移---
+timeshift                   #系统备份器
+stow                        #文件管理器
+
