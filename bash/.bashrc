@@ -9,13 +9,14 @@ alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 alias ll='ls -lah'
 # 自己定义的命令
-alias tback='sudo grub-mkconfig -o /boot/grub/grub.cfg'
-alias cdman='cd /usr/local/share/man/man1/'
-alias cdwork='cd ~/workflow/'
 alias cddot='cd ~/.dotfiles/'
+alias cdman='cd /usr/local/share/man/man1/'
+alias cdsh='cd ~/shscripts/'
+alias tback='sudo grub-mkconfig -o /boot/grub/grub.cfg'
+
 # 自己定义的函数
 vim_practice(){
-    cp ~/workflow/vim_practice.txt /tmp/vim_practice.txt
+    cp ~/.dotfiles/vim_practice.txt /tmp/vim_practice.txt
     vim /tmp/vim_practice.txt
 }
 PS1='[\u@\h \W]\$ '
