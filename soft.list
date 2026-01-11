@@ -7,7 +7,7 @@ base-devel          #AUR包必须安装的前置
 btrfs-progs         #btrfs文件系统包
 archlinux-keyring   #GPG证书
 networkmanager      #网络管理
-vim                 #编辑器
+gvim                #vim编辑器的其他版本，因为arch官方的不支持剪贴板
 amd-ucode           #芯片微码
 grub                #启动引导器
 grub-btrfs          #自动生成grub启动项时，添加快照入口
@@ -68,6 +68,7 @@ man-db                      #阅读man的组件
 man-pages                   #man手册本体
 man-pages-zh_cn             #中文化man手册
 openssh                     #ssh核心工具 ssh ssh-keygen sshd
+wl-clipboard                #wayland下对应的x-clipboard 剪贴板
 #ark 压缩软件
 #gwenview 图像处理器
 
