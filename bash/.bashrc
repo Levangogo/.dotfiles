@@ -12,7 +12,6 @@ alias ll='ls -lah'
 alias cddot='cd ~/.dotfiles/'
 alias cdman='cd /usr/local/share/man/man1/'
 alias cdsh='cd ~/shscripts/'
-alias tback='sudo grub-mkconfig -o /boot/grub/grub.cfg'
 
 # 自己定义的函数
 vim_practice(){
