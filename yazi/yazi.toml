@@ -1,0 +1,6 @@
+[mgr]
+show_hidden = true
+linemode = "size_and_mtime"
+
+[plugins]
+full-border = true

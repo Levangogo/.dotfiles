@@ -1,3 +1,4 @@
+#!/bin/bash
 #
 # ~/.bashrc
 #
@@ -19,7 +20,7 @@ vim_practice(){
     vim /tmp/vim_practice.txt
 }
 PS1='[\u@\h \W]\$ '
-export EDITOR='vim' #设置默认文本编辑器是vim
+export EDITOR='nvim' #设置默认文本编辑器是nvim
 export WEBKIT_DISABLE_DMABUF_RENDERER=1 #解决clash在wayland下显示问题
 
 # bash设置

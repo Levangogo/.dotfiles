@@ -41,6 +41,8 @@ fcitx5-gtk          #前端模块
 fcitx5-qt           #同上
 fcitx5-chinese-addons#官方中文输入引擎
 fcitx5-material-color#输入法主题
+fcitx5-rime         #rime输入法框架
+rime-ice-git        #雾凇拼音
 
 #---显卡驱动---
 nvidia
@@ -51,9 +53,16 @@ nvidia-settings
 linuxqq
 wechat-universal-bwrap
 
-#--shell---
-zsh
-zsh-completions
+#--终端相关---
+fish    #fish shell
+yazi    #文件管理器lua和toml设置
+neovim  #文本编辑器lua设置
+
+#--neovim插件相关---
+luarocks        #
+nodejs          #javascript运行环境
+npm             #javascript包管理器
+deno            #rust编写的javascript运行时--nodejs
 
 #---代理软件---
 clash-verge-rev-bin
